@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[user]
+	name = Jordany Ngoko
+	email = jordanyngoko@gmail.com
+[commit]
+	gpgsign = false
